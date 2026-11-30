@@ -46,8 +46,8 @@ export const contact = {
     {
       type: "linkedin",
       label: "LinkedIn",
-      value: "linkedin.com/in/bargana-kukuh-raditya",
-      href: "https://linkedin.com/in/bargana-kukuh-raditya/",
+      value: "linkedin.com/in/bkraditya",
+      href: "https://linkedin.com/in/bkraditya/",
       external: true,
     },
   ],
