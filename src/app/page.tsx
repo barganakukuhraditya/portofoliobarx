@@ -8,6 +8,7 @@ import { experience, organization } from "@/data/portofolio";
 import Contact from "@/components/sections/contact";
 import Publications from "@/components/sections/publications";
 import BackToTop from "@/components/UI/backtotop";
+import Certifications from "@/components/sections/certifications";
 import Reveal from "@/components/UI/reveal";
 
 export default function Home() {
@@ -22,6 +23,7 @@ export default function Home() {
         <Reveal><Experience data={experience} id="experience"/></Reveal>
         <Reveal><Experience data={organization} id="organization"/></Reveal>
         <Reveal><Publications/></Reveal>
+        <Reveal><Certifications/></Reveal>
         <Reveal><Contact/></Reveal>
       </main>
       <BackToTop />

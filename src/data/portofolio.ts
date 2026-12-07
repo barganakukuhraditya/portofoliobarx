@@ -182,7 +182,8 @@ export const organization: ExperienceSection = {
         "/organization/himatif-3.jpg",
       ],
       links: [
-        { label: "Certificate of Completion",
+        {
+          label: "Certificate of Completion",
           href: "/sertifikasi/himatif.png"
         }
       ],
@@ -311,6 +312,91 @@ export const projects: {
       image: "/projects/learnonid.png",
       tags: ["Go Fiber", "MongoDB", "JavaScript", "REST API", "Learning Platform"],
       href: "https://learnonid.github.io/",
+    },
+  ],
+};
+
+export type CertificateItem = {
+  title: string;
+  issuer: string;
+  date: string;
+  image?: string;
+  credentialId?: string;
+  href?: string;
+};
+
+export const certifications: {
+  eyebrow: string;
+  heading: string;
+  description: string;
+  items: CertificateItem[];
+} = {
+  eyebrow: "Credentials",
+  heading: "Certifications",
+  description:
+    "Certifications and training that validate my skills and keep me learning.",
+  items: [
+    {
+      title: "Computer Network",
+      issuer: "Badan Nasional Sertifikasi Profesi",
+      date: "29 October 2026 - 29 October 2029",
+      image: "/sertifikasi/computer-network.png",
+      // credentialId: "ABC-12345",
+      // href: "https://...",
+    },
+    {
+      title: "Introduction to the ABAP Workbench",
+      issuer: "Edugate Indonesia",
+      date: "February 2025",
+      image: "/sertifikasi/introduction-ABAP.jpg",
+    },
+    {
+      title: "Database Programming with SQL",
+      issuer: "Oracle Academy",
+      date: "July 2025",
+      image: "/sertifikasi/database-programming-with-SQL.png",
+    },
+    {
+      title: "Database Design",
+      issuer: "Oracle Academy",
+      date: "April 2025",
+      image: "/sertifikasi/database-design.png",
+    },
+    {
+      title: "SAP Overview",
+      issuer: "Edugate Indonesia",
+      date: "July 2024",
+      image: "/sertifikasi/SAP-overview.jpg",
+    },
+    {
+      title: "Go Programming Language",
+      issuer: "Great Learning",
+      date: "March 2024",
+      image: "/sertifikasi/GoLanguage-GreatLearning.jpg",
+    },
+    {
+      title: "Introduction to JavaScript",
+      issuer: "Great Learning",
+      date: "March 2024",
+      image: "/sertifikasi/JavaScript-GreatLearning.jpg",
+    },
+    {
+      title: "Java Programming",
+      issuer: "Oracle Academy",
+      date: "May 2023",
+      image: "/sertifikasi/Java-Programming.jpg",
+    },
+    {
+      title: "Java Fundamentals",
+      issuer: "Oracle Academy",
+      date: "January 2023",
+      image: "/sertifikasi/Java-Fundamentals.jpg",
+    },
+    {
+      title: "MATLAB Onramp",
+      issuer: "MathWorks",
+      date: "March 2023",
+      image: "/sertifikasi/MATLAB.jpg",
     },
   ],
 };
