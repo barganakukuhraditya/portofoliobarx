@@ -14,7 +14,7 @@ export const navLinks = [
 
 export const hero = {
   marqueeText: "BARGANA KUKUH",
-  photo: "/profile-barx.png",
+  photo: "/new-barx.png",
   photoAlt: "Foto Bargana Kukuh Raditya",
 };
 
@@ -279,6 +279,14 @@ export const projects: {
         "Back end of a mailroom information system built during my internship at PT Pos Indonesia, featuring JWT authentication, secure CRUD operations, and RESTful APIs deployed to Heroku for a Flutter mobile app.",
       image: "/projects/mailingroom.png",
       tags: ["Go", "MongoDB", "JWT", "RESTful API", "Heroku", "Flutter"],
+      // href: "https://github.com/username-kamu/repo",
+    },
+    {
+      title: "Mail Delivery SLA Prediction Dashboard",
+      description:
+        "A machine learning-based dashboard for predicting mail delivery SLA compliance using XGBoost optimized with Particle Swarm Optimization (PSO). Integrated with rainfall data to identify delivery delay risks, explain prediction factors using SHAP, and generate optimal mail posting schedules through Genetic Algorithm (GA).",
+      image: "/projects/dashboard-SLA.png",
+      tags: ["Python", "XGBoost", "PSO", "SHAP", "Genetic Algorithm", "Machine Learning", "Streamlit"],
       // href: "https://github.com/username-kamu/repo",
     },
     {

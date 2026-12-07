@@ -55,7 +55,7 @@ export default function Hero() {
         width={900}
         height={1100}
         priority
-        className="absolute bottom-0 left-1/2 z-10 h-[88%] w-auto max-w-none -translate-x-1/2 object-contain object-bottom md:h-[100%]"
+        className="absolute bottom-0 left-1/2 z-10 h-[78%] w-auto max-w-none -translate-x-1/2 object-contain object-bottom md:h-[82%]"
       />
 
       {/* Layer 3: Scroll Down */}
