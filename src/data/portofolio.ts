@@ -222,6 +222,7 @@ export const publications: {
       authors: "Syafrial Fachri Pane, Bargana Kukuh Raditya",
       summary: "A PSO-optimized XGBoost framework for predicting postal letter delivery delays and SLA violations, reaching 0.6605 accuracy and 0.6059 F1-score. Posting day was the strongest delay driver at 78.6%.",
       tags: [
+        "Python",
         "XGBoost",
         "Particle Swarm Optimization",
         "Machine Learning",
